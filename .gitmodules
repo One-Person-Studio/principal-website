@@ -1,0 +1,3 @@
+[submodule ".one-person-studio/design-system"]
+	path = .one-person-studio/design-system
+	url = https://github.com/One-Person-Studio/design-system.git
