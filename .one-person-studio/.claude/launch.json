@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "design-system",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "serve", "design-system"],
+      "port": 4173,
+      "autoPort": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "one-person-studio-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "onepersonstudio.org — site estático, pronto para Cloudflare Pages.",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs"
+  }
+}
