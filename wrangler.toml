@@ -1,2 +1,7 @@
 name = "one-person-studio-website"
-pages_build_output_dir = "public"
+main = "src/index.js"
+compatibility_date = "2026-09-02"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
