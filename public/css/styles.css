@@ -344,6 +344,7 @@ p.body-p strong{color:var(--ops-text-primary);font-weight:600}
   display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;
   font-family:var(--ops-font-mono);font-size:11px;color:var(--ops-text-tertiary);letter-spacing:.02em;
 }
+.footer-legal{display:flex;flex-direction:column;gap:6px}
 .footer-bottom a{
   color:var(--ops-text-tertiary);text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--ops-border-strong);
   transition:color var(--ops-duration-fast) var(--ops-ease-standard),text-decoration-color var(--ops-duration-fast) var(--ops-ease-standard);
